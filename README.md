@@ -42,17 +42,6 @@ The application relies on a relational database structured across 4 main tables:
 
 ---
 
-## 📸 Screenshots
-
-*(Upload screenshots to your repo and add the links here)*
-
-![Home Page](link-to-screenshot-1.jpg)
-*Modern, responsive storefront.*
-
-![Admin Panel](link-to-screenshot-2.jpg)
-*Custom-built admin dashboard for inventory management.*
-
----
 
 ## 🛠️ How to Run Locally
 
